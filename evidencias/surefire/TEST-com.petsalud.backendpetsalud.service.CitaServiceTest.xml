@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.289" tests="9" errors="0" skipped="0" failures="0" flakes="0">
+  <testcase name="consultaPorIdMascotaVeterinarioYFechas" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.247" />
+  <testcase name="usuarioSinRolClinicoImpideAgendar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.007" />
+  <testcase name="motivoEnBlancoImpideAgendar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.003" />
+  <testcase name="veterinarioInexistenteImpideAgendar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.004" />
+  <testcase name="agendaConFechaMotivoMascotaYVeterinario" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.011" />
+  <testcase name="completaYCancelaGuardandoElEstado" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.005" />
+  <testcase name="mascotaInexistenteImpideAgendar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.003" />
+  <testcase name="estadoDesconocidoOCitaInexistenteImpidenModificar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.003" />
+  <testcase name="horarioOcupadoImpideAgendar" classname="com.petsalud.backendpetsalud.service.CitaServiceTest" time="0.003" />
+</testsuite>
